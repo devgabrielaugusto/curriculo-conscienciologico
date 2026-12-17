@@ -3,6 +3,10 @@
  * Edite este arquivo para adicionar novas atualizações, gescons, lives ou itens do currículo.
  */
 window.SITE_DATA = {
+    analytics: {
+        measurementId: "G-LJP2SGMZ11"
+    },
+
     profile: {
         name: "Gabriel Augusto",
         fullName: "Gabriel Augusto Narciso Barreiros",
