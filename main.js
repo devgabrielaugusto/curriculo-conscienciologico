@@ -475,12 +475,9 @@
     renderLives();
 
     // -------------------------------------------------------------------------
-    // 6. Tenepes External Link & Lazy Embed Toggle
+    // 6. Tenepes External Link
     // -------------------------------------------------------------------------
     const tenepesExtBtn = document.getElementById("tenepes-external-btn");
-    const tenepesToggleBtn = document.getElementById("tenepes-toggle-btn");
-    const tenepesEmbedWrap = document.getElementById("tenepes-embed-wrap");
-    const tenepesIframe = document.getElementById("tenepes-iframe");
 
     tenepesExtBtn.href = tenepes.formUrl;
 
@@ -489,27 +486,6 @@
             action_type: "external_form",
             link_url: tenepes.formUrl
         });
-    });
-
-    tenepesToggleBtn.addEventListener("click", () => {
-        const isOpen = !tenepesEmbedWrap.hidden;
-        if (isOpen) {
-            tenepesEmbedWrap.hidden = true;
-            tenepesToggleBtn.setAttribute("aria-expanded", "false");
-            tenepesToggleBtn.querySelector("span").textContent = "Preencher aqui na página";
-            trackEvent("click_tenepes", { action_type: "close_inline_form" });
-        } else {
-            if (!tenepesIframe.getAttribute("src")) {
-                tenepesIframe.setAttribute("src", tenepes.embedUrl);
-            }
-            tenepesEmbedWrap.hidden = false;
-            tenepesToggleBtn.setAttribute("aria-expanded", "true");
-            tenepesToggleBtn.querySelector("span").textContent = "Ocultar formulário";
-            trackEvent("click_tenepes", {
-                action_type: "open_inline_form",
-                link_url: tenepes.embedUrl
-            });
-        }
     });
 
     // -------------------------------------------------------------------------

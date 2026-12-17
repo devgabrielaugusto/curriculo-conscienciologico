@@ -358,7 +358,6 @@ window.SITE_DATA = {
     ],
 
     tenepes: {
-        formUrl: "https://docs.google.com/forms/d/e/1FAIpQLScDjJPrMR3DPf-dNj3T9lnZ29s4F2_bVYoILO3JJVWjUNo5Zg/viewform",
-        embedUrl: "https://docs.google.com/forms/d/e/1FAIpQLScDjJPrMR3DPf-dNj3T9lnZ29s4F2_bVYoILO3JJVWjUNo5Zg/viewform?embedded=true"
+        formUrl: "https://docs.google.com/forms/d/e/1FAIpQLScDjJPrMR3DPf-dNj3T9lnZ29s4F2_bVYoILO3JJVWjUNo5Zg/viewform"
     }
 };
