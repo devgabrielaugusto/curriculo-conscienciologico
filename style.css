@@ -543,39 +543,6 @@ input {
     transform: translate(2px, -2px);
 }
 
-/* Stats Strip */
-.stats-strip {
-    margin-top: 1.25rem;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-}
-
-.stat-item {
-    background: var(--bg-elevated);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-md);
-    padding: 1.15rem 1.25rem;
-    text-align: center;
-}
-
-.stat-value {
-    display: block;
-    font-family: var(--font-display);
-    font-style: italic;
-    font-size: 2.1rem;
-    font-weight: 700;
-    line-height: 1.05;
-    color: var(--cosmos-accent);
-}
-
-.stat-label {
-    display: block;
-    margin-top: 0.25rem;
-    font-size: 0.82rem;
-    color: var(--text-muted);
-}
-
 /* ==========================================================================
    Featured Update Card
    ========================================================================== */
@@ -1264,7 +1231,6 @@ input {
         justify-content: center;
     }
 
-    .stats-strip,
     .resources-grid {
         grid-template-columns: repeat(2, 1fr);
     }

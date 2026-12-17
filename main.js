@@ -139,17 +139,6 @@
         });
     }
 
-    const statsEl = document.getElementById("hero-stats");
-    statsEl.innerHTML = profile.stats
-        .map(
-            (st) => `
-            <div class="stat-item">
-                <span class="stat-value">${st.value}</span>
-                <span class="stat-label">${st.label}</span>
-            </div>`
-        )
-        .join("");
-
     // -------------------------------------------------------------------------
     // 2. Featured Update (auto-thumbnail from YouTube link, no image upload needed)
     // -------------------------------------------------------------------------

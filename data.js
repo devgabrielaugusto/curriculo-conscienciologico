@@ -32,12 +32,6 @@ window.SITE_DATA = {
                 icon: "fa-brands fa-tiktok",
                 handle: "@eu.augustogabriel"
             }
-        ],
-        stats: [
-            { value: "4", label: "Verbetes publicados" },
-            { value: "13", label: "Gescons catalogadas" },
-            { value: "8", label: "Lives e podcasts" },
-            { value: "2019", label: "Voluntariado desde" }
         ]
     },
 
