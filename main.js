@@ -5,7 +5,7 @@
     // -------------------------------------------------------------------------
     // 1. Hero & Stats
     // -------------------------------------------------------------------------
-    const { profile, featuredUpdate, curriculum, gescons, lives, tenepes } = data;
+    const { profile, featuredResources, featuredUpdate, curriculum, gescons, lives, tenepes } = data;
 
     document.getElementById("hero-handle").textContent = profile.handle;
     document.getElementById("hero-name").textContent = profile.name;
@@ -21,6 +21,26 @@
             </a>`
         )
         .join("");
+
+    const resourcesGridEl = document.getElementById("resources-grid");
+    if (resourcesGridEl && featuredResources) {
+        resourcesGridEl.innerHTML = featuredResources
+            .map(
+                (res) => `
+                <a class="resource-card" href="${res.url}" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon" aria-hidden="true">
+                        <i class="${res.icon}"></i>
+                    </div>
+                    <div class="resource-body">
+                        <span class="resource-tag">${res.tag}</span>
+                        <h3 class="resource-title">${res.title}</h3>
+                        <p class="resource-subtitle">${res.subtitle}</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square resource-arrow" aria-hidden="true"></i>
+                </a>`
+            )
+            .join("");
+    }
 
     const statsEl = document.getElementById("hero-stats");
     statsEl.innerHTML = profile.stats

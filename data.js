@@ -37,6 +37,51 @@ window.SITE_DATA = {
         ]
     },
 
+    featuredResources: [
+        {
+            title: "Portal da Conscienciologia",
+            subtitle: "Site oficial de apresentação da ciência",
+            tag: "Portal",
+            url: "https://conscienciologia.org.br/",
+            icon: "fa-solid fa-compass"
+        },
+        {
+            title: "Conheça a Conscienciologia",
+            subtitle: "Campus CEAEC · Vídeo introdutório",
+            tag: "Vídeo",
+            url: "https://www.youtube.com/watch?v=jKbO8xgHETs",
+            icon: "fa-brands fa-youtube"
+        },
+        {
+            title: "Documentário Projeciologia",
+            subtitle: "IIPC · A história por trás do tratado",
+            tag: "Documentário",
+            url: "https://www.youtube.com/watch?v=Enw8gCI8J6g",
+            icon: "fa-solid fa-film"
+        },
+        {
+            title: "Livros Gratuitos (Editares)",
+            subtitle: "Acervo de obras em PDF para download",
+            tag: "PDF Gratuito",
+            url: "https://editares.org/pdf-gratuito/",
+            icon: "fa-solid fa-book-open"
+        },
+        {
+            title: "Periódicos da Conscienciologia",
+            subtitle: "Revistas e artigos paracientíficos",
+            tag: "Periódicos",
+            url: "https://periodicos.conscienciologia.org.br/",
+            icon: "fa-solid fa-newspaper"
+        },
+        {
+            title: "Enciclopédia da Conscienciologia",
+            subtitle: "Consulta aberta a milhares de verbetes",
+            tag: "Enciclopédia",
+            url: "https://enciclopediadaconscienciologia.org/",
+            icon: "fa-solid fa-magnifying-glass"
+        }
+    ],
+
     featuredUpdate: {
         badge: "Última Atividade",
         eventTag: "Tertúlia Matinal nº 529",

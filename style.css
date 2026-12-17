@@ -439,6 +439,110 @@ input {
     font-size: 1rem;
 }
 
+/* Featured Conscienciologia & Projeciologia Resources */
+.hero-resources {
+    margin-top: 1.75rem;
+    padding: 1.75rem;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(155deg, rgba(25, 18, 44, 0.78), rgba(11, 8, 20, 0.86));
+    border: 1px solid rgba(177, 133, 247, 0.22);
+    box-shadow: var(--shadow-card);
+}
+
+.resources-header {
+    text-align: center;
+    margin-bottom: 1.35rem;
+}
+
+.resources-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.resources-title em {
+    font-style: italic;
+    color: var(--cosmos-accent);
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.resource-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 1.05rem 1.1rem;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(177, 133, 247, 0.16);
+    transition: border-color 0.25s, background-color 0.25s, transform 0.25s var(--ease-out);
+}
+
+.resource-card:hover {
+    border-color: var(--border-hover);
+    background: rgba(177, 133, 247, 0.1);
+    transform: translateY(-2px);
+}
+
+.resource-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(177, 133, 247, 0.14);
+    border: 1px solid rgba(177, 133, 247, 0.28);
+    color: var(--cosmos-accent);
+    font-size: 0.95rem;
+}
+
+.resource-body {
+    min-width: 0;
+    flex: 1;
+}
+
+.resource-tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cosmos-accent-bright);
+    margin-bottom: 0.15rem;
+}
+
+.resource-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--text-primary);
+}
+
+.resource-subtitle {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+    line-height: 1.35;
+}
+
+.resource-arrow {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    margin-top: 0.2rem;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.resource-card:hover .resource-arrow {
+    color: var(--cosmos-accent-bright);
+    transform: translate(2px, -2px);
+}
+
 /* Stats Strip */
 .stats-strip {
     margin-top: 1.25rem;
@@ -1186,7 +1290,8 @@ input {
         justify-content: center;
     }
 
-    .stats-strip {
+    .stats-strip,
+    .resources-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -1232,7 +1337,8 @@ input {
     }
 
     .gescons-grid,
-    .lives-grid {
+    .lives-grid,
+    .resources-grid {
         grid-template-columns: 1fr;
     }
 
