@@ -4,383 +4,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Currículo Conscienciológico</title>
+    <meta name="description"
+        content="Gabriel Augusto — Pesquisador e Docente em Conscienciologia e Projeciologia. Publicações (Gescons), Lives, Minicurrículo e Solicitação de Tenepes.">
+    <meta name="theme-color" content="#07050d">
+    <title>Gabriel Augusto — Currículo Conscienciológico</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
-    <main>
-        <!-- Profile Section -->
-        <section id="profile" class="section hero">
-            <div class="profile-container reveal">
-                <div class="photo-placeholder">
-                    <!-- Placeholder image -->
-                    <img src="perfil_preta.png" alt="Profile Photo">
+    <div class="cosmos-backdrop" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <a href="#topo" class="brand-mark">
+                <span class="brand-monogram">GA</span>
+                <span class="brand-handle">@eu.augustogabriel</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#atualizacoes" class="nav-link">Atualizações</a></li>
+                <li><a href="#curriculo" class="nav-link">Currículo</a></li>
+                <li><a href="#gescons" class="nav-link">Gescons</a></li>
+                <li><a href="#lives" class="nav-link">Lives</a></li>
+                <li><a href="#tenepes" class="nav-link nav-cta">Tenepes</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="nav-links">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main id="topo">
+        <!-- Hero Section -->
+        <section class="hero section" aria-labelledby="hero-name">
+            <div class="container">
+                <div class="hero-card reveal">
+                    <div class="hero-avatar-wrap">
+                        <div class="hero-avatar-ring">
+                            <img src="perfil.jpg" alt="Foto de Gabriel Augusto" width="180" height="180"
+                                fetchpriority="high" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="hero-content">
+                        <span class="hero-handle-pill">
+                            <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+                            <span id="hero-handle">@eu.augustogabriel</span>
+                        </span>
+
+                        <h1 id="hero-name" class="hero-title">Gabriel Augusto</h1>
+                        <p id="hero-tagline" class="hero-tagline"></p>
+
+                        <div class="hero-actions">
+                            <a href="#atualizacoes" class="btn btn-primary">
+                                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                                Última Atividade
+                            </a>
+                            <a href="#tenepes" class="btn btn-secondary">
+                                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                                Solicitar Tenepes
+                            </a>
+                        </div>
+
+                        <div id="hero-socials" class="hero-socials" aria-label="Redes sociais"></div>
+                    </div>
                 </div>
-                <h1 class="name">Gabriel Augusto</h1>
-                <div class="social-links">
-                    <a href="http://youtube.com/@eu.gabrielaugusto" target="_blank" aria-label="YouTube"><i
-                            class="fa-brands fa-youtube"></i></a>
-                    <a href="https://www.instagram.com/eu.augustogabriel" target="_blank" aria-label="Instagram"><i
-                            class="fa-brands fa-instagram"></i></a>
-                    <a href="https://www.tiktok.com/@eu.augustogabriel" target="_blank" aria-label="TikTok"><i
-                            class="fa-brands fa-tiktok"></i></a>
-                </div>
+
+                <div id="hero-stats" class="stats-strip reveal" aria-label="Resumo de produção"></div>
             </div>
         </section>
 
-        <!-- Main Tabs Selector -->
-        <div class="main-tabs-container reveal">
+        <!-- Featured Update Section -->
+        <section id="atualizacoes" class="section" aria-labelledby="title-atualizacoes">
             <div class="container">
-                <div class="main-tabs">
-                    <button class="main-tab-btn active" data-target="updates">Atualizações</button>
-                    <button class="main-tab-btn" data-target="curriculum">Minicurrículo</button>
-                    <button class="main-tab-btn" data-target="gescons">Gescons</button>
-                    <button class="main-tab-btn" data-target="lives">Lives</button>
-                    <button class="main-tab-btn" data-target="tenepes">Solicitação de tenepes</button>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Em destaque</span>
+                    <h2 id="title-atualizacoes" class="section-title">Atualizações <em>Recentes</em></h2>
                 </div>
-            </div>
-        </div>
 
-        <!-- Updates Section -->
-        <section id="updates" class="section main-tab-content active">
-            <div class="container reveal">
-                <div class="section-content-wrapper">
-                    <div class="section-content">
-                        <div class="update-card">
-                            <div class="update-image">
-                                <img src="atualizacao.jpeg" alt="Foto da Atividade">
-                            </div>
-                            <div class="update-info">
-                                <h3>TM - Shifting: Análise Projeciológica </h3>
-                                <p class="update-meta"><i class="fa-regular fa-calendar-days"></i> <strong>Data e
-                                        Horário:</strong> 22/11/2026 às 09:00</p>
-                                <p class="update-description">
-                                    Na Tertúlia Matinal nº 529, apresentarei o tema "Shifting: Análise Projeciológica",
-                                    analisando essa prática viral entre jovens nas redes sociais que dizem possuir a
-                                    habilidade de transportar suas consciências para uma realidade paralela.
-                                </p>
-                                <div class="update-links">
-                                    <a href="https://www.youtube.com/watch?v=DfDQT3K931A" target="_blank" class="btn"><i
-                                            class="fa-solid fa-play"></i> Assista</a>
-                                    <a href=""
-                                        target="https://drive.google.com/file/d/169dFwPpjmi-JTGUkUkKPn4OCyyRGqRgK/view"
-                                        class="btn btn-outline"><i class="fa-solid fa-file-pdf"></i> Paper</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <article id="featured-update" class="update-card reveal"></article>
             </div>
         </section>
 
         <!-- Minicurriculum Section -->
-        <section id="curriculum" class="section main-tab-content" style="display: none;">
-            <div class="container reveal">
-                <div class="section-content-wrapper">
-                    <div class="section-content">
-                        <br>
-                        <div class="curriculum-tabs">
-                            <button class="tab-btn active" data-target="card-pessoal">Pessoal</button>
-                            <button class="tab-btn" data-target="card-conscienciologia">Conscienciologia</button>
-                        </div>
-                        <div class="curriculum-grid">
-                            <div class="card tab-content active" id="card-pessoal">
-                                <h3><i class="fa-regular fa-user"></i> Pessoal</h3>
-                                <ul>
-                                    <li><strong>Nome Completo:</strong> Gabriel Augusto Narciso Barreiros</li>
-                                    <li><strong>Data de Nascimento:</strong> 11/11/1996</li>
-                                    <li><strong>Graduação:</strong> Análise e Desenvolvimento de Sistemas na Fundação
-                                        Educacional do Município de Assis (FEMA)</li>
-                                    <li><strong>Pós-graduação:</strong> Estatística Computacional Aplicada na
-                                        Universidade
-                                        Federal de Minas Gerais (UFMG)</li>
-                                    <li><strong>Nacionalidade:</strong> Brasileira</li>
-                                    <li><strong>Naturalidade:</strong> Assis</li>
-                                    <li><strong>Estado:</strong> São Paulo</li>
-                                    <li><strong>Atividade Profissional:</strong> Analista de Dados</li>
-                                </ul>
-                            </div>
+        <section id="curriculo" class="section" aria-labelledby="title-curriculo">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Trajetória &amp; Formação</span>
+                    <h2 id="title-curriculo" class="section-title">Mini<em>currículo</em></h2>
+                    <p class="section-subtitle">Formação acadêmica, atuação profissional em dados e voluntariado na
+                        Conscienciologia.</p>
+                </div>
 
-                            <div class="card black-card tab-content" id="card-conscienciologia" style="display: none;">
-                                <h3><i class="fa-solid fa-brain"></i> Conscienciologia</h3>
-                                <ul>
-                                    <li><strong>Voluntariado:</strong> Instituto Internacional de Projeciologia e
-                                        Conscienciologia - Gestão de Eventos; Coordenação
-                                        <br><span class="date-span">(Início: 2025 - Fim: Atualmente)</span>
-                                    </li>
-                                    <li>Centro de Altos Estudos da Consiencilogia - Ambiental
-                                        <br><span class="date-span">(Início: 2024 - Fim: 2025)</span>
-                                    </li>
-                                    <li>Paraecologicus - Comunicação; Tecnologia
-                                        <br><span class="date-span">(Início: 2021 - Fim: 2024)</span>
-                                    </li>
-                                    <li>Instituto Cognopolitano de Geografia e Estatística -
-                                        Tecnologia <br><span class="date-span">(Início: 2019 - Fim: Atualmente)</span>
-                                    </li>
-                                    <li><strong>Formação Docente:</strong> Reaprendentia (2024); Instituto Internacional
-                                        de
-                                        Projeciologia e Conscienciologia (2025)</li>
-                                    <li><strong>Tenepessista desde:</strong> 2024</li>
-                                    <li><strong>Verbetógrafo desde:</strong> 2021</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+                <div class="curriculum-grid">
+                    <article class="glass-card reveal" aria-labelledby="curriculo-pessoal-title">
+                        <h3 id="curriculo-pessoal-title" class="card-heading">
+                            <i class="fa-regular fa-user" aria-hidden="true"></i>
+                            Pessoal &amp; Acadêmico
+                        </h3>
+                        <dl id="curriculum-personal-list" class="info-list"></dl>
+                    </article>
+
+                    <article class="glass-card glass-card-accent reveal" aria-labelledby="curriculo-consc-title">
+                        <h3 id="curriculo-consc-title" class="card-heading">
+                            <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                            Conscienciologia &amp; Voluntariado
+                        </h3>
+                        <div id="curriculum-milestones" class="milestones-list"></div>
+                        <h4 class="timeline-subheading">Histórico de Voluntariado</h4>
+                        <ol id="curriculum-volunteering" class="timeline-list"></ol>
+                    </article>
                 </div>
             </div>
         </section>
 
         <!-- Gescons Section -->
-        <section id="gescons" class="section bg-light main-tab-content" style="display: none;">
-            <div class="container reveal">
-                <div class="section-content-wrapper">
-                    <div class="section-content">
-                        <div class="curriculum-tabs">
-                            <button class="tab-btn active" data-target="gescon-artigos">Artigos</button>
-                            <button class="tab-btn" data-target="gescon-verbetes">Verbetes</button>
-                            <button class="tab-btn" data-target="gescon-tertulia">Papers</button>
-                            <button class="tab-btn" data-target="gescon-monografias">Monografias</button>
-                        </div>
-                        <div class="gescons-categories">
-                            <div class="category tab-content active" id="gescon-artigos">
-                                <h3><i class="fa-solid fa-file-lines"></i> Artigos</h3>
-                                <ul class="gescon-list">
-                                    <li><span>[2026]</span>
-                                        <p>Catálise Tenepessológica: O Papel da Formação Docente e da Aplicação de
-                                            Técnicas Projetivas no Planejamento da Conscin Tenepessável</p>
-                                        <p><strong>Revista de Parapedagogia</strong></p>
-                                        <a href="" target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2026]</span>
-                                        <p>VII CIPRO & XIII Semana Paracientífica da Conscienciologia</p>
-                                        <p><strong>Revista Homo projector</strong></p>
-                                        <a href="https://drive.google.com/file/d/14T4GsZfoPhwUWS8TWsdAyjiXdm67he88/view"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2025]</span>
-                                        <p>Autorganização Inversiva: Sinergismo Recin de Minitrafar-Assunção de
-                                            Megatrafor</p>
-                                        <p><strong>Revista da Gestações Conscienciais</strong></p>
-                                        <a href="https://drive.google.com/file/d/1yfFUQIY1rXLLt48MNeN4nSGtYWe9Bwta/view"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2022]</span>
-                                        <p>Reflexões Cosmoéticas Acerca do Consumo de Pré-humanos</p>
-                                        <p><strong>Revista da Cosmoeticologia</strong></p>
-                                        <a href="#" target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2021]</span>
-                                        <p>Mobilização Básica de Energias no Ambiente Intrafísico Laboral</p>
-                                        <p><strong>Revista da Conscienciologia Aplicada</strong></p>
-                                        <a href="https://periodicos.conscienciologia.org.br/artigo/mobilizacao-basica-de-energias-no-ambiente-intrafisico-laboral-altEHpwB2Jrzi4W1n0BU"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="category tab-content" id="gescon-verbetes" style="display: none;">
-                                <h3><i class="fa-solid fa-book-open"></i> Verbetes</h3>
-                                <ul class="gescon-list">
-                                    <li><span>[2026]</span>
-                                        <p>Plano de Ação Extrafísica</p>
-                                        <p><strong>Enciclopédia da Conscienciologia</strong></p>
-                                        <a href="https://enciclopediadaconscienciologia.org/7434-plano-de-acao-extrafisica"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2025]</span>
-                                        <p>Zooconviviograma</p>
-                                        <p><strong>Enciclopédia da Conscienciologia</strong></p>
-                                        <a href="https://enciclopediadaconscienciologia.org/7065-zooconviviograma"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2025]</span>
-                                        <p>Ano de Aplicação de Técnicas Projetivas</p>
-                                        <p><strong>Enciclopédia da Conscienciologia</strong></p>
-                                        <a href="https://enciclopediadaconscienciologia.org/6932-ano-de-aplicacao-de-tecnicas-projetivas"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2021]</span>
-                                        <p>MBE no Ambiente Laboral</p>
-                                        <p><strong>Enciclopédia da Conscienciologia</strong></p>
-                                        <a href="https://enciclopediadaconscienciologia.org/5510-mbe-no-ambiente-laboral"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="category tab-content" id="gescon-tertulia" style="display: none;">
-                                <h3><i class="fa-solid fa-video"></i> Tertúlia Matinal</h3>
-                                <ul class="gescon-list">
-                                    <li><span>[2026]</span>
-                                        <p>Shifting: Análise Projeciológica</p>
-                                        <a href="https://www.youtube.com/watch?v=DfDQT3K931A"
-                                            target="_blank">Transmissão <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                        <a href="https://drive.google.com/file/d/169dFwPpjmi-JTGUkUkKPn4OCyyRGqRgK/view"
-                                            target="_blank">Paper <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2025]</span>
-                                        <p>Estatística Projeciológica</p>
-                                        <a href="https://www.youtube.com/watch?v=C0ZB1Smjz_w"
-                                            target="_blank">Transmissão <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                        <a href="https://www.tertuliarium.org/pdf/TM-440" target="_blank">Paper <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                        <a href="https://docs.google.com/presentation/d/1SVN8LrAsy9E3RwfMl7yA-sjUOTOc8HAgwnlK0fCAFD4/edit?usp=sharing"
-                                            target="_blank">Apresentação <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="category tab-content" id="gescon-monografias" style="display: none;">
-                                <h3><i class="fa-solid fa-graduation-cap"></i> Monografias</h3>
-                                <ul class="gescon-list">
-                                    <li><span>[2025]</span>
-                                        <p>Classificação e Análise de Verbetes da Enciclopédia da Conscienciologia
-                                            com Processamento de Linguagem Natural e Métodos de Machine Learning</p>
-                                        <p><strong>Universidade Federal de Minas Gerais (UFMG)</strong></p>
-                                        <a href="https://repositorio.ufmg.br/items/f8ab0dfa-2b55-4499-aed5-3b43443be52a"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                    <li><span>[2017]</span>
-                                        <p>Pesquisa sobre os Tipos de Ataques às Vulnerabilidades com Kali Linux</p>
-                                        <p><strong>Fundação Educacional do Município de Assis (FEMA)</strong></p>
-                                        <a href="https://drive.google.com/file/d/1QbkQX1D6R6HKvLffO9lFuPU7MG1mk7Th/view"
-                                            target="_blank">Acessar <i
-                                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+        <section id="gescons" class="section" aria-labelledby="title-gescons">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Gestações Conscienciais</span>
+                    <h2 id="title-gescons" class="section-title">Publicações &amp; <em>Gescons</em></h2>
+                    <p class="section-subtitle">Artigos científicos, verbetes na Enciclopédia da Conscienciologia,
+                        papers e monografias.</p>
+                </div>
+
+                <div class="controls-bar reveal">
+                    <div id="gescon-filters" class="filter-pills" role="tablist" aria-label="Filtrar publicações"></div>
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <label for="gescon-search" class="sr-only">Buscar gescons</label>
+                        <input type="search" id="gescon-search" placeholder="Buscar por título, revista ou ano..."
+                            autocomplete="off">
                     </div>
                 </div>
+
+                <div id="gescons-grid" class="gescons-grid reveal"></div>
+                <p id="gescons-empty" class="empty-state" hidden>Nenhuma publicação encontrada para esse filtro.</p>
             </div>
         </section>
 
-        <!-- Lives Section -->
-        <section id="lives" class="section main-tab-content" style="display: none;">
-            <div class="container reveal">
-                <div class="section-content-wrapper">
-                    <div class="section-content">
-                        <div class="lives-list">
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Out-of-Body Experiences: Inside the VII CIPRO Congress
-                                    </h4>
-                                    <p>Data: 2026 | Cosmovision Podcast</p>
-                                    <a href="https://youtu.be/z5n8fJIPzVQ?t=2172" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Projeção astral com Gabriel Augusto #64
-                                    </h4>
-                                    <p>Data: 2026 | Projeção Astral com Luiz Dias</p>
-                                    <a href="https://www.youtube.com/watch?v=u3snG9DnR4o" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Painel Evolutivo I CIPRO - Congresso de Projeciologia #288
-                                    </h4>
-                                    <p>Data: 2026 | Instituição: IIPC</p>
-                                    <a href="https://www.youtube.com/watch?v=2WpAYuAMHcU" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>HORA DA CURA AO VIVO 07-04-26 - Superando o Medo da Morte.
-                                    </h4>
-                                    <p>Data: 2026 | Instituição: NTTVFOZ</p>
-                                    <a href="https://www.youtube.com/watch?v=P6wv8Z9H4Ws" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Programa Projeciologia: Ano de Aplicação de Técnicas Projetivas (IIPC-LIVE).
-                                    </h4>
-                                    <p>Data: 2025 | Instituição: IIPC</p>
-                                    <a href="https://www.youtube.com/watch?v=GPNYuKgE6Vs" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Organização projeciológica do inversor
-                                    </h4>
-                                    <p>Data: 2025 | Instituição: Assinvéxis</p>
-                                    <a href="https://www.youtube.com/watch?v=9l8JYWMkzto" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Conexão Socin: Cenário do Veganismo na CCCI
-                                    </h4>
-                                    <p>Data: 2025 | Instituição: Paraecologicus</p>
-                                    <a href="https://www.youtube.com/watch?v=8hoR_Lo1hSE" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                            <div class="live-item">
-                                <div class="live-icon"><i class="fa-solid fa-play"></i></div>
-                                <div class="live-details">
-                                    <h4>Conexão Verpon: Parabotânica | histórico, conceitos e reflexões</h4>
-                                    <p>Data: 2024 | Instituição: Paraecologicus</p>
-                                    <a href="https://www.youtube.com/watch?v=0JesZlsa3b8" target="_blank">Assistir
-                                        Gravação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        <!-- Lives & Podcasts Section -->
+        <section id="lives" class="section" aria-labelledby="title-lives">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Divulgação Paracientífica</span>
+                    <h2 id="title-lives" class="section-title">Lives &amp; <em>Podcasts</em></h2>
+                    <p class="section-subtitle">Participações em entrevistas, painéis de congressos e debates sobre
+                        Projeciologia e Conscienciologia.</p>
                 </div>
+
+                <div class="controls-bar controls-bar-centered reveal">
+                    <div id="lives-filters" class="filter-pills" role="tablist" aria-label="Filtrar lives por ano"></div>
+                </div>
+
+                <div id="lives-grid" class="lives-grid reveal"></div>
             </div>
         </section>
 
         <!-- Tenepes Request Section -->
-        <section id="tenepes" class="section bg-light main-tab-content" style="display: none;">
-            <div class="container reveal">
-                <h2 class="section-title">Solicitação de Tenepes</h2>
-                <div class="section-content-wrapper">
-                    <div class="section-content">
-                        <p class="section-subtitle">A Tenepes é a Tarefa Energética Pessoal, diária, de doação de
-                            energias para consciências intra e extrafísicas, realizada de modo anônimo e gratuitamente
-                            pelo praticante da técnica, em conjunto com amparador extrafísico. Esta é uma técnica
-                            baseada na Conscienciologia.</p>
-                        <p class="section-subtitle">A técnica foi proposta pelo pesquisador Waldo Vieira na década de
-                            90. Conhecida
-                            anteriormente pelo termo “passes para o escuro”, seus procedimentos foram sistematizados com
-                            o livro Manual da Tenepes.</p>
-                        <div class="form-container">
-                            <!-- Substitua o link do src do iframe pelo link de embed do seu Google Forms -->
-                            <iframe
-                                src="https://docs.google.com/forms/d/e/1FAIpQLScDjJPrMR3DPf-dNj3T9lnZ29s4F2_bVYoILO3JJVWjUNo5Zg/viewform?embedded=true"
-                                width="100%" height="3000" frameborder="0" marginheight="0"
-                                marginwidth="0">Carregando…</iframe>
+        <section id="tenepes" class="section" aria-labelledby="title-tenepes">
+            <div class="container">
+                <div class="tenepes-card glass-card reveal">
+                    <div class="tenepes-header">
+                        <span class="section-eyebrow">Assistência Energética</span>
+                        <h2 id="title-tenepes" class="section-title">Solicitação de <em>Tenepes</em></h2>
+                    </div>
+
+                    <div class="tenepes-body">
+                        <p>
+                            A <strong>Tenepes</strong> (Tarefa Energética Pessoal) é uma prática diária de doação de
+                            energias para consciências intrafísicas e extrafísicas, realizada de forma
+                            <strong>anônima e gratuita</strong> pelo praticante em parceria com amparadores
+                            extrafísicos.
+                        </p>
+                        <p>
+                            Proposta pelo pesquisador <strong>Waldo Vieira</strong> na década de 1990 (anteriormente
+                            conhecida como <em>“passes para o escuro”</em>), seus procedimentos foram sistematizados no
+                            livro <em>Manual da Tenepes</em>.
+                        </p>
+                    </div>
+
+                    <div class="tenepes-pillars" aria-label="Características da Tenepes">
+                        <span class="pillar-chip"><i class="fa-regular fa-clock" aria-hidden="true"></i> Prática diária</span>
+                        <span class="pillar-chip"><i class="fa-solid fa-user-shield" aria-hidden="true"></i> 100% anônima</span>
+                        <span class="pillar-chip"><i class="fa-regular fa-heart" aria-hidden="true"></i> Totalmente gratuita</span>
+                    </div>
+
+                    <div class="tenepes-actions">
+                        <a id="tenepes-external-btn" href="#" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            Abrir Formulário de Solicitação
+                        </a>
+                        <button type="button" id="tenepes-toggle-btn" class="btn btn-secondary" aria-expanded="false"
+                            aria-controls="tenepes-embed-wrap">
+                            <i class="fa-regular fa-rectangle-list" aria-hidden="true"></i>
+                            <span>Preencher aqui na página</span>
+                        </button>
+                    </div>
+
+                    <div id="tenepes-embed-wrap" class="tenepes-embed-wrap" hidden>
+                        <p class="embed-note">Formulário oficial via Google Forms:</p>
+                        <div class="iframe-shell">
+                            <iframe id="tenepes-iframe" title="Formulário de Solicitação de Tenepes" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
                     </div>
                 </div>
@@ -388,12 +225,19 @@
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="year"></span> Currículo Conscienciológico.</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-brand">
+                <span class="footer-name">Gabriel Augusto</span> · <span id="footer-year"></span> · Currículo
+                Conscienciológico
+            </p>
+            <a href="#topo" class="back-to-top">
+                Voltar ao topo <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
         </div>
     </footer>
 
+    <script src="data.js"></script>
     <script src="main.js"></script>
 </body>
 
