@@ -499,15 +499,6 @@
         });
     });
 
-    document.querySelectorAll(".hero-actions a").forEach((link) => {
-        link.addEventListener("click", () => {
-            trackEvent("click_nav_cta", {
-                target_section: link.getAttribute("href"),
-                source_area: "hero"
-            });
-        });
-    });
-
     // Scroll depth tracking (25%, 50%, 75%, 100%)
     const scrollThresholds = [25, 50, 75, 100];
     const firedScrollThresholds = new Set();
