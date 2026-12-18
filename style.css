@@ -5,8 +5,9 @@
     --bg-base: #ffffff;
     --bg-surface: #f7f7f9;
     --bg-elevated: #ffffff;
-    --bg-elevated-strong: #fafafa;
-    --bg-pill: #f3f3f6;
+    --bg-dark-card: #0b0912;
+    --bg-dark-card-alt: #130f1e;
+    --bg-pill: #f1f1f4;
 
     --cosmos-accent: #7c3aed;
     --cosmos-neon: #b185f7;
@@ -17,8 +18,9 @@
     --text-secondary: #3f3f46;
     --text-muted: #71717a;
 
-    --border-subtle: rgba(17, 17, 21, 0.1);
-    --border-hover: rgba(124, 58, 237, 0.45);
+    --border-subtle: rgba(17, 17, 21, 0.14);
+    --border-strong: rgba(17, 17, 21, 0.24);
+    --border-hover: rgba(17, 17, 21, 0.5);
 
     --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -28,8 +30,9 @@
     --radius-lg: 24px;
     --radius-pill: 999px;
 
-    --shadow-card: 0 10px 30px rgba(17, 17, 21, 0.05);
-    --shadow-glow: 0 0 28px rgba(177, 133, 247, 0.22);
+    --shadow-card: 0 12px 32px rgba(17, 17, 21, 0.06);
+    --shadow-dark-card: 0 22px 50px rgba(11, 9, 18, 0.18);
+    --shadow-glow: 0 0 32px rgba(177, 133, 247, 0.35);
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -163,8 +166,63 @@ input {
 }
 
 .glass-card-accent {
-    background: var(--bg-surface);
-    border-color: var(--border-subtle);
+    background: linear-gradient(155deg, var(--bg-dark-card-alt), var(--bg-dark-card));
+    border-color: rgba(177, 133, 247, 0.28);
+    color: #ffffff;
+    box-shadow: var(--shadow-dark-card);
+}
+
+.glass-card-accent .card-heading {
+    color: #ffffff;
+    border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.glass-card-accent .card-heading i {
+    color: var(--cosmos-neon);
+}
+
+.glass-card-accent .milestone-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(177, 133, 247, 0.22);
+}
+
+.glass-card-accent .milestone-box strong {
+    color: var(--cosmos-neon);
+}
+
+.glass-card-accent .milestone-box span {
+    color: #d4cfe2;
+}
+
+.glass-card-accent .timeline-subheading {
+    color: #9e96b3;
+}
+
+.glass-card-accent .timeline-list::before {
+    background: rgba(177, 133, 247, 0.25);
+}
+
+.glass-card-accent .timeline-item::before {
+    background: var(--bg-dark-card);
+    border-color: #6f6882;
+}
+
+.glass-card-accent .timeline-item.is-current::before {
+    background: var(--cosmos-neon);
+    border-color: #e2ccff;
+    box-shadow: 0 0 12px rgba(177, 133, 247, 0.85);
+}
+
+.glass-card-accent .timeline-inst {
+    color: #ffffff;
+}
+
+.glass-card-accent .timeline-meta {
+    color: #cbc4dc;
+}
+
+.glass-card-accent .timeline-period {
+    color: var(--cosmos-neon);
 }
 
 /* Buttons */
@@ -188,13 +246,14 @@ input {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--cosmos-neon), var(--cosmos-accent));
+    background: #111115;
     color: #ffffff;
-    box-shadow: 0 8px 22px rgba(124, 58, 237, 0.26);
+    box-shadow: 0 8px 20px rgba(17, 17, 21, 0.16);
 }
 
 .btn-primary:hover {
-    box-shadow: 0 12px 28px rgba(124, 58, 237, 0.38);
+    background: #23232b;
+    box-shadow: 0 10px 24px rgba(17, 17, 21, 0.24);
 }
 
 .btn-secondary {
@@ -284,9 +343,15 @@ input {
 }
 
 .nav-cta {
-    color: var(--cosmos-accent-bright);
-    border: 1px solid rgba(124, 58, 237, 0.32);
-    background: rgba(177, 133, 247, 0.08);
+    color: #ffffff;
+    border: 1px solid #111115;
+    background: #111115;
+}
+
+.nav-cta:hover {
+    color: #ffffff;
+    background: var(--cosmos-accent);
+    border-color: var(--cosmos-accent);
 }
 
 .nav-toggle {
@@ -314,11 +379,12 @@ input {
     grid-template-columns: auto 1fr;
     gap: 2.75rem;
     align-items: center;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    background: linear-gradient(145deg, var(--bg-dark-card-alt), var(--bg-dark-card));
+    border: 1px solid rgba(177, 133, 247, 0.28);
     border-radius: 28px;
     padding: 2.75rem;
-    box-shadow: var(--shadow-card);
+    color: #ffffff;
+    box-shadow: var(--shadow-dark-card);
 }
 
 .hero-avatar-ring {
@@ -326,7 +392,7 @@ input {
     height: 184px;
     border-radius: 50%;
     padding: 4px;
-    background: linear-gradient(135deg, var(--cosmos-neon), var(--cosmos-accent));
+    background: linear-gradient(135deg, var(--cosmos-neon), rgba(177, 133, 247, 0.3));
     box-shadow: var(--shadow-glow);
 }
 
@@ -346,9 +412,9 @@ input {
     border-radius: var(--radius-pill);
     font-size: 0.8rem;
     font-weight: 500;
-    color: var(--text-secondary);
-    background: #ffffff;
-    border: 1px solid var(--border-subtle);
+    color: var(--cosmos-neon);
+    background: rgba(177, 133, 247, 0.12);
+    border: 1px solid rgba(177, 133, 247, 0.3);
     margin-bottom: 0.9rem;
 }
 
@@ -358,20 +424,21 @@ input {
     font-weight: 600;
     line-height: 1.02;
     letter-spacing: -0.02em;
+    color: #ffffff;
     margin-bottom: 0.65rem;
 }
 
 .hero-tagline {
     font-family: var(--font-display);
     font-size: clamp(1.3rem, 2.3vw, 1.7rem);
-    color: var(--text-secondary);
+    color: #d4cfe2;
     line-height: 1.3;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1.25rem;
 }
 
 .hero-tagline em {
     font-style: italic;
-    color: var(--cosmos-accent);
+    color: var(--cosmos-neon);
 }
 
 .hero-socials {
@@ -388,30 +455,30 @@ input {
     border-radius: var(--radius-pill);
     font-size: 0.84rem;
     font-weight: 500;
-    color: var(--text-primary);
-    background: #ffffff;
-    border: 1px solid var(--border-subtle);
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
     transition: color 0.2s, border-color 0.2s, background-color 0.2s, transform 0.2s;
 }
 
 .social-pill:hover {
-    color: var(--text-primary);
-    border-color: var(--border-hover);
-    background: #fafafa;
+    color: #ffffff;
+    border-color: var(--cosmos-neon);
+    background: rgba(177, 133, 247, 0.18);
     transform: translateY(-2px);
 }
 
 .social-pill i {
-    color: var(--text-primary);
+    color: var(--cosmos-neon);
     font-size: 1rem;
 }
 
-/* Featured Conscienciologia & Projeciologia Resources */
+/* Featured Projeciologia & Conscienciologia Resources */
 .hero-resources {
     margin-top: 1.75rem;
     padding: 1.75rem;
     border-radius: var(--radius-lg);
-    background: var(--bg-surface);
+    background: #ffffff;
     border: 1px solid var(--border-subtle);
     box-shadow: var(--shadow-card);
 }
@@ -571,9 +638,9 @@ input {
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--cosmos-accent-bright);
-    background: rgba(177, 133, 247, 0.14);
-    border: 1px solid rgba(177, 133, 247, 0.28);
+    color: #ffffff;
+    background: #111115;
+    border: 1px solid #111115;
 }
 
 .update-date {
@@ -789,11 +856,11 @@ input {
 }
 
 .filter-btn.active {
-    background: linear-gradient(135deg, var(--cosmos-neon), var(--cosmos-accent));
+    background: #111115;
     color: #ffffff;
-    border-color: transparent;
+    border-color: #111115;
     font-weight: 600;
-    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.25);
+    box-shadow: 0 4px 12px rgba(17, 17, 21, 0.14);
 }
 
 .search-box {
@@ -921,8 +988,8 @@ input {
 }
 
 .gescon-link:hover {
-    background: var(--cosmos-accent);
-    border-color: var(--cosmos-accent);
+    background: #111115;
+    border-color: #111115;
     color: #ffffff;
 }
 
@@ -1057,14 +1124,25 @@ input {
 }
 
 /* ==========================================================================
-   Tenepes Section
+   Tenepes Section (Dark Contrast Card + Neon Cosmos CTA)
    ========================================================================== */
 .tenepes-card {
     max-width: 860px;
     margin-inline: auto;
     text-align: center;
-    background: var(--bg-surface);
-    border-color: var(--border-subtle);
+    background: linear-gradient(160deg, var(--bg-dark-card-alt), var(--bg-dark-card));
+    border-color: rgba(177, 133, 247, 0.28);
+    color: #ffffff;
+    box-shadow: var(--shadow-dark-card);
+}
+
+.tenepes-card .section-eyebrow,
+.tenepes-card .section-title em {
+    color: var(--cosmos-neon);
+}
+
+.tenepes-card .section-title {
+    color: #ffffff;
 }
 
 .tenepes-header {
@@ -1074,7 +1152,7 @@ input {
 .tenepes-body {
     max-width: 65ch;
     margin: 0 auto 1.5rem;
-    color: var(--text-secondary);
+    color: #d4cfe2;
     font-size: 0.98rem;
     font-weight: 300;
     display: grid;
@@ -1096,9 +1174,9 @@ input {
     padding: 0.42rem 0.9rem;
     border-radius: var(--radius-pill);
     font-size: 0.82rem;
-    color: var(--text-secondary);
-    background: #ffffff;
-    border: 1px solid var(--border-subtle);
+    color: #e6dcff;
+    background: rgba(177, 133, 247, 0.12);
+    border: 1px solid rgba(177, 133, 247, 0.28);
 }
 
 .tenepes-actions {
@@ -1106,6 +1184,17 @@ input {
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.85rem;
+}
+
+.tenepes-card .btn-primary {
+    background: linear-gradient(135deg, var(--cosmos-neon), #8b4dff);
+    color: #0b0912;
+    box-shadow: 0 8px 26px rgba(177, 133, 247, 0.35);
+}
+
+.tenepes-card .btn-primary:hover {
+    background: linear-gradient(135deg, #c6a4ff, var(--cosmos-neon));
+    box-shadow: 0 12px 32px rgba(177, 133, 247, 0.5);
 }
 
 /* ==========================================================================
