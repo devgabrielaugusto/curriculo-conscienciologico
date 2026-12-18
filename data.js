@@ -12,7 +12,7 @@ window.SITE_DATA = {
         fullName: "Gabriel Augusto Narciso Barreiros",
         handle: "@eu.augustogabriel",
         photo: "perfil.jpg",
-        tagline: "Pesquisador e Docente em <em>Conscienciologia</em> e <em>Projeciologia</em>",
+        tagline: "Pesquisador e Docente em <em>Projeciologia</em> e <em>Conscienciologia</em>",
         socials: [
             {
                 name: "YouTube",
