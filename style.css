@@ -337,20 +337,21 @@ input {
 
 .nav-link:hover,
 .nav-link.active {
-    color: var(--text-primary);
-    background: var(--bg-pill);
+    color: var(--cosmos-accent-bright);
+    background: rgba(177, 133, 247, 0.14);
 }
 
 .nav-cta {
     color: #ffffff;
-    border: 1px solid #111115;
-    background: #111115;
+    border: 1px solid var(--cosmos-accent);
+    background: linear-gradient(135deg, var(--cosmos-neon), var(--cosmos-accent));
+    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.25);
 }
 
 .nav-cta:hover {
     color: #ffffff;
-    background: var(--cosmos-accent);
-    border-color: var(--cosmos-accent);
+    background: linear-gradient(135deg, #c29bff, var(--cosmos-accent-bright));
+    border-color: var(--cosmos-accent-bright);
 }
 
 .nav-toggle {
@@ -880,11 +881,11 @@ input {
 }
 
 .filter-btn.active {
-    background: #111115;
+    background: linear-gradient(135deg, var(--cosmos-neon), var(--cosmos-accent));
     color: #ffffff;
-    border-color: #111115;
+    border-color: transparent;
     font-weight: 600;
-    box-shadow: 0 4px 12px rgba(17, 17, 21, 0.14);
+    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.28);
 }
 
 .search-box {
